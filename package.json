@@ -1,0 +1,14 @@
+{
+  "name": "remote-claude",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Drive your PC's Claude Code from any device — relay-first, 100% local, end-to-end encrypted.",
+  "scripts": {
+    "setup": "bun scripts/setup.ts",
+    "start": "bun scripts/start.ts",
+    "test": "bun scripts/test-all.ts"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  }
+}

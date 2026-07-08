@@ -1,0 +1,13 @@
+{
+  "name": "remote-claude-daemon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/daemon.ts",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "libsodium-wrappers": "0.8.4"
+  }
+}

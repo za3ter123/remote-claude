@@ -1,0 +1,20 @@
+# deps + builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# vendored reference implementations (not ours to redistribute)
+reference/
+sandbox/
+
+# agent/editor state
+.claude/
+**/.claude/
+
+# daemon identity keys / runtime state (lives in ~/.remote-claude by default)
+.remote-claude/
+
+# logs + os cruft
+*.log
+.DS_Store
+Thumbs.db
